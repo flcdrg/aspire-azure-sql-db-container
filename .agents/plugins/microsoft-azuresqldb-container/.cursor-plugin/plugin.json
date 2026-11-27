@@ -1,0 +1,25 @@
+{
+  "name": "microsoft-azuresqldb-container",
+  "displayName": "Microsoft Azure SQL Database container",
+  "version": "1.0.0",
+  "description": "Develop and test applications locally with the Azure SQL Database container, including setup, secure connections, schema and data management, CI, migration from SQL Server containers, local-to-cloud workflows, APIs, and RAG.",
+  "author": {
+    "name": "Microsoft"
+  },
+  "homepage": "https://microsoft.github.io/azure-sql-database-container/",
+  "repository": "https://github.com/microsoft/microsoft-sql",
+  "license": "MIT",
+  "keywords": [
+    "microsoft-sql",
+    "azure-sql",
+    "database",
+    "container",
+    "docker",
+    "podman",
+    "local-development",
+    "ci",
+    "rag",
+    "vector-search"
+  ],
+  "skills": "skills/"
+}

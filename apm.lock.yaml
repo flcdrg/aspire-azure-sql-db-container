@@ -1,0 +1,84 @@
+lockfile_version: '4'
+apm_version: 0.39.0
+manifest_targets:
+- copilot
+dependencies:
+- repo_url: microsoft/microsoft-sql
+  name: microsoft-azuresqldb-container
+  host: github.com
+  resolved_commit: 3224561abf68c98c1ab47e27d2a06e30acdd330a
+  version: 1.0.0
+  virtual_path: plugins/microsoft-azuresqldb-container
+  is_virtual: true
+  package_type: agent_plugin
+  content_hash: sha256:00cc3773c1c8721f68cde1deabb7a16112678c3ae9a6e02a3dbb4061b1033999
+  discovered_via: microsoft-sql
+  marketplace_plugin_name: microsoft-azuresqldb-container
+  source_url: https://github.com/microsoft/microsoft-sql
+  source_digest: sha256:33c617ad2dc5016f5300bdac981a541c5f76f5cb189fe845152528ffb9a2dac7
+  declared_license: MIT
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-auth/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-ci/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-connections/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-container/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-dab/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-faq/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-feedback/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-from-sql-server/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-functions/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-import/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-local-to-cloud/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-rag/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-scaffold/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-schema-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-seed/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-sidecar/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  - path: skills/azuresql-db-testing/LICENSE
+    source: LICENSE
+    hash: sha256:e7c8a93f63429e322ccc9b79c927320adee6e8422781762990c9955071ebbcd6
+  native_plugin:
+    name: microsoft-azuresqldb-container
+    root: .agents/plugins/microsoft-azuresqldb-container
+    fingerprint: sha256:4a6cc9833a49d7c8780e91df95bdc9a2a6486db5083a7afe8edc510a3ec2c3a2
+    marketplace:
+      name: apm-p-78d83cc9
+      path: ./.agents/plugins
+  native_declared:
+  - copilot
+deployments: []

@@ -1,0 +1,12 @@
+{
+  "name": "apm-p-78d83cc9",
+  "owner": {
+    "name": "APM"
+  },
+  "plugins": [
+    {
+      "name": "microsoft-azuresqldb-container",
+      "source": "./microsoft-azuresqldb-container"
+    }
+  ]
+}

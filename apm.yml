@@ -1,0 +1,16 @@
+name: aspire-azure-sql-db-container
+version: 1.0.0
+description: APM project for aspire-azure-sql-db-container
+author: David Gardiner
+# Which agent platforms to deploy to.
+# Resolution order: --target flag > this field > 'apm config set target'
+# > auto-detect from filesystem.
+# Accepted values: agent-skills, antigravity, claude, codex, copilot, cursor, gemini, grok-bot, grok-build, hermes, kiro, opencode, windsurf
+targets:
+  - copilot
+dependencies:
+  apm:
+    - microsoft/microsoft-sql/plugins/microsoft-azuresqldb-container
+  mcp: []
+includes: auto
+scripts: {}
